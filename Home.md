@@ -275,15 +275,10 @@ cd vertx-ddns
 - 示例
 > `DNS Provider：#provider，Status：#status`  -----parser---->  `DNS Provider：ALIYUN, Status：2021-08-28 15:14:01`
 
-### 注
+### FAQ
 - 默认登录的用户名密码：`vertx`
 - `Windows`、`macOS`系统下`Docker`不支持`host`模式
 - 默认禁止外网访问，如启动需要请编辑`$HOME/.vertx_ddns/secure_config.json`文件中`notAllowWanAccess`字段值为`false`，并重启服务
-
-### 界面
-<img src="./img/img.png"/>
-<img src="./img/log.png"/>
-<img src="./img/webhook.png"/>
 
 ### License
 
